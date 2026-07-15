@@ -1,0 +1,5 @@
+weather_env/
+*.pkl
+*.pk1
+__pycache__/
+.ipynb_checkpoints/
